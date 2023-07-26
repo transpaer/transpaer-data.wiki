@@ -2,7 +2,7 @@
 
 TODO
 
-# EU EColabel
+# EU EcoLabel
 
 TODO
 
