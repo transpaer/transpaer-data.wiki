@@ -1,6 +1,6 @@
 # BCorp
 
-The data-set of [B Impact Assessment](https://data.world/blab/b-corp-impact-data) is a public good, therefore, we have the right to use their data-set containing Impact Data on Certified B Corporations. We also take [B-Corp](https://www.bcorporation.net/en-us/terms-of-use/) Terms of Use and [data.world[(https://data.world/legal/terms/) terms of use into account for our use of data.
+The data-set of [B Impact Assessment](https://data.world/blab/b-corp-impact-data) is a public good, therefore, we have the right to use their data-set containing Impact Data on Certified B Corporations. We also take [B-Corp](https://www.bcorporation.net/en-us/terms-of-use/) Terms of Use and [data.world][(https://data.world/legal/terms/) terms of use into account for our use of data.
 
 # EU EcoLabel
 
