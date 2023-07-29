@@ -12,7 +12,7 @@ TODO
 
 # Open Food Facts
 
-We use Open Food Facts for their openly available source of data about products (mainly food) with barcodes (for easy identification), pictures, producers, brands, categories, etc. Based on [Open Food Facts Terms of use] (https://world.openfoodfacts.org/terms-of-use) this database is available under the [Open Database License] (https://opendatacommons.org/licenses/odbl/1-0/). Therefore, we can have access to their open data.
+We use Open Food Facts for their openly available source of data about products (mainly food) with barcodes (for easy identification), pictures, producers, brands, categories, etc. Based on [Open Food Facts Terms of use](https://world.openfoodfacts.org/terms-of-use) this database is available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). Therefore, we can have access to their open data.
 
 # TCO
 
