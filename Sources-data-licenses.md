@@ -4,7 +4,7 @@ The data-set of [B Impact Assessment](https://data.world/blab/b-corp-impact-data
 
 # EU EcoLabel
 
-We use EU Ecolabel to check products compliance with the EU Ecolabel criteria. According to [EU Ecolabel Products] dataset(https://data.europa.eu/data/datasets/eu-ecolabel-products?locale=en), this data-set has public access rights.
+We use EU Ecolabel to check products compliance with the EU Ecolabel criteria. According to [EU Ecolabel Products](https://data.europa.eu/data/datasets/eu-ecolabel-products?locale=en) dataset, this data-set has public access rights.
 Since it is contributed by its users on [Creative Commons license](https://creativecommons.org/licenses/by/4.0/), we can use them freely.
 
 # Fashion Transparency Index
@@ -17,7 +17,9 @@ We use Open Food Facts for their openly available source of data about products 
 
 # TCO
 
-TODO
+TCO certifies individual products. Unfortunately in the data they provide, there is no entry that would allow us to reliably connect those entry to broader databases like WikiData.
+
+Through their [Product Finder](https://tcocertified.com/product-finder/) tool, we can gain [limited access](https://tcocertified.com/blog/addition-of-sustainability-in-e-catalogs-brings-clarity-to-purchasers/) to their dataset for measurable sustainability performance of certified products on their website.
 
 # Wikidata and Wikimedia
 
